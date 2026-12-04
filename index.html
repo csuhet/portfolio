@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carolina Suhet | Edição, Revisão Pedagógica & Design Instrucional</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Nunito"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style id="tema-variaveis">
+    :root {
+      --bg-principal: #FBF9F6;
+      --bg-secundario: #F2EDE7;
+      --bg-card: #FFFFFF;
+      --cor-primaria: #4E6E5D;       /* Verde Sálvia Pastel */
+      --cor-primaria-suave: #E6EFEA;
+      --cor-destaque: #C97A63;       /* Terracota Pastel */
+      --cor-destaque-suave: #F9EBE8;
+      --texto-principal: #2A302D;
+      --texto-suave: #5F6964;
+      --borda-suave: #E5DFD7;
+    }
+
+    body {
+      background-color: var(--bg-principal);
+      color: var(--texto-principal);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .bg-principal { background-color: var(--bg-principal); }
+    .bg-secundario { background-color: var(--bg-secundario); }
+    .bg-card { background-color: var(--bg-card); }
+    .bg-primaria { background-color: var(--cor-primaria); }
+    .bg-primaria-suave { background-color: var(--cor-primaria-suave); }
+    .bg-destaque { background-color: var(--cor-destaque); }
+    .bg-destaque-suave { background-color: var(--cor-destaque-suave); }
+    .text-primaria { color: var(--cor-primaria); }
+    .text-destaque { color: var(--cor-destaque); }
+    .text-principal { color: var(--texto-principal); }
+    .text-suave { color: var(--texto-suave); }
+    .border-suave { border-color: var(--borda-suave); }
+
+    .card-editorial {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card-editorial:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px -12px rgba(78, 110, 93, 0.14);
+    }
+
+    /* Controles de edição só aparecem quando o modo edição privado está ativo */
+    .somente-edicao { display: none !important; }
+    body.modo-edicao .somente-edicao { display: inline-flex !important; }
+    body.modo-edicao [contenteditable="true"] {
+      outline: 2px dashed var(--cor-destaque);
+      outline-offset: 4px;
+      border-radius: 6px;
+      background-color: rgba(255, 255, 255, 0.75);
+      cursor: text;
+    }
+    body.modo-edicao [contenteditable="true"]:focus {
+      outline: 2px solid var(--cor-primaria);
+      background-color: #FFFFFF;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased">
+
+  <!-- BARRA PRIVADA DE EDIÇÃO (OCULTA PARA VISITANTES - ATIVE COM CTRL+E OU 3 CLIQUES NO MONOGRAMA CS) -->
+  <div id="barra-edicao" class="hidden sticky top-0 z-50 bg-stone-900 text-white px-4 py-3 shadow-xl border-b border-stone-700">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="px-2.5 py-1 rounded-md bg-amber-400 text-stone-950 text-xs font-bold uppercase tracking-wider">Modo Edição</span>
+        <span class="text-xs text-stone-300 hidden md:inline">Clique em qualquer texto para editar na hora.</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="text-xs text-stone-400 mr-1">Paleta:</span>
+        <button onclick="aplicarPaleta('salvia')" class="px-2.5 py-1 rounded-full text-xs font-medium bg-[#E6EFEA] text-[#2A302D] hover:scale-105 transition">🌿 Sálvia</button>
+        <button onclick="aplicarPaleta('lavanda')" class="px-2.5 py-1 rounded-full text-xs font-medium bg-[#EDE9F5] text-[#2E2A3B] hover:scale-105 transition">🪻 Lavanda</button>
+        <button onclick="aplicarPaleta('rosa')" class="px-2.5 py-1 rounded-full text-xs font-medium bg-[#F8E8EC] text-[#3B2A2F] hover:scale-105 transition">🌸 Rosa Chá</button>
+        <button onclick="aplicarPaleta('ceu')" class="px-2.5 py-1 rounded-full text-xs font-medium bg-[#E6EFF5] text-[#26323A] hover:scale-105 transition">☁️ Azul Névoa</button>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button onclick="abrirGerenciadorProjetos()" class="px-3 py-1.5 rounded-lg bg-stone-700 hover:bg-stone-600 text-xs font-semibold transition">
+          📂 Projetos & Links
+        </button>
+        <button onclick="baixarHTMLFinal()" class="px-3.5 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-stone-950 text-xs font-bold transition shadow">
+          💾 Baixar Site Pronto
+        </button>
+        <button onclick="alternarModoEdicao(false)" class="px-3 py-1.5 rounded-lg bg-stone-800 hover:bg-stone-700 text-xs text-stone-300">
+          Sair
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CABEÇALHO LIMPO PARA RECRUTADORES E CLIENTES -->
+  <header class="sticky top-0 z-40 bg-principal/90 backdrop-blur-md border-b border-suave">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3 select-none">
+        <button id="gatilho-edicao" type="button" title="Carolina Suhet" class="w-9 h-9 rounded-full bg-primaria text-white font-serif font-semibold flex items-center justify-center text-sm tracking-wider cursor-pointer focus:outline-none">
+          CS
+        </button>
+        <a href="#inicio" data-editavel="marca-nome" class="font-serif font-semibold text-lg text-primaria">Carolina Suhet</a>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-suave">
+        <a href="#contribuicao" class="hover:text-primaria transition">Habilidades & Entregas</a>
+        <a href="#portfolio" class="hover:text-primaria transition">Projetos Desenvolvidos</a>
+        <a href="#publicacoes" class="hover:text-primaria transition">Escrita & Pesquisa</a>
+        <a href="#trajetoria" class="hover:text-primaria transition">Trajetória</a>
+      </nav>
+
+      <a href="#contato" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl bg-primaria text-white hover:opacity-95 transition">
+        Entrar em contato
+      </a>
+    </div>
+  </header>
+
+  <!-- ABERTURA: DIRETA, ACOLHEDORA E COM TIPOGRAFIA SUAVE -->
+  <section id="inicio" class="pt-12 pb-16 md:pt-16 md:pb-24 px-5 border-b border-suave">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 items-center">
+      
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primaria-suave text-primaria text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-primaria"></span>
+          <span data-editavel="hero-badge">Supervisão Editorial • Edição & Revisão • Design Instrucional</span>
+        </div>
+
+        <h1 data-editavel="hero-titulo" class="font-serif text-3xl sm:text-5xl font-semibold text-primaria leading-[1.18]">
+          Olá! Meu nome é Carolina. Desenvolvo e reviso materiais didáticos com rigor editorial e olhar pedagógico.
+        </h1>
+
+        <p data-editavel="hero-subtitulo" class="text-base sm:text-lg text-suave leading-relaxed">
+          Licenciada em Letras, Especialista em Design Instrucional e pós-graduanda em Língua Inglesa e Literaturas. Atuo na produção de conteúdos educacionais digitais e impressos — de coleções de <strong>Linguagens, Literatura e Bilíngue</strong> a trilhas de <strong>STEAM/STEM, Cultura Maker e Educação Corporativa</strong>.
+        </p>
+
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="#portfolio" class="px-6 py-3.5 rounded-2xl bg-primaria text-white font-semibold text-sm hover:opacity-95 transition shadow-sm">
+            Ver Materiais Desenvolvidos
+          </a>
+          <a href="#contribuicao" class="px-6 py-3.5 rounded-2xl bg-card border border-suave text-principal font-semibold text-sm hover:border-primaria transition">
+            Como Posso Contribuir
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-suave">
+          <div>
+            <p data-editavel="stat-1-num" class="font-serif text-xl sm:text-2xl font-semibold text-primaria">Edição & Revisão</p>
+            <p data-editavel="stat-1-txt" class="text-xs text-suave mt-0.5">Preparação, cotejo e BNCC</p>
+          </div>
+          <div>
+            <p data-editavel="stat-2-num" class="font-serif text-xl sm:text-2xl font-semibold text-primaria">STEAM & Maker</p>
+            <p data-editavel="stat-2-txt" class="text-xs text-suave mt-0.5">Jornadas e projetos criativos</p>
+          </div>
+          <div>
+            <p data-editavel="stat-3-num" class="font-serif text-xl sm:text-2xl font-semibold text-primaria">Bilíngue</p>
+            <p data-editavel="stat-3-txt" class="text-xs text-suave mt-0.5">Autoria e tradução EN / PT</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- COLUNA VISUAL: ESPAÇOS LIMPOS PARA VOCÊ SUBIR SUA FOTO E IMAGEM DE DESTAQUE -->
+      <div class="lg:col-span-5 space-y-5">
+        <div class="bg-card rounded-3xl p-5 border border-suave shadow-sm flex items-center gap-5">
+          <div class="shrink-0">
+            <div id="box-foto-perfil" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-destaque-suave border border-destaque/30 flex flex-col items-center justify-center overflow-hidden text-center p-2">
+              <span class="font-serif text-2xl font-semibold text-destaque">CS</span>
+              <span class="text-[10px] text-suave mt-1">São Paulo / SP</span>
+            </div>
+            <label class="somente-edicao mt-2 cursor-pointer text-[11px] font-semibold text-primaria hover:underline items-center gap-1">
+              📷 Subir foto
+              <input type="file" accept="image/*" class="hidden" onchange="carregarImagemLocal(event, 'foto-perfil')" />
+            </label>
+          </div>
+
+          <div class="space-y-1.5">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-destaque-suave text-destaque text-[11px] font-bold">Editora, Revisora & Designer Instrucional</span>
+            <h2 data-editavel="card-perfil-nome" class="font-serif text-xl font-semibold text-principal">Carolina Suhet</h2>
+            <p data-editavel="card-perfil-bio" class="text-xs text-suave leading-relaxed">
+              Experiência da sala de aula à supervisão editorial na Baya Creative Learning, Galena, Editora do Brasil e CENPEC.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-card rounded-3xl p-4 border border-suave shadow-sm">
+          <div id="box-imagem-destaque" class="w-full h-52 sm:h-56 rounded-2xl bg-primaria-suave/70 border border-primaria/20 flex flex-col items-center justify-center overflow-hidden text-center p-6">
+            <p class="font-serif text-base font-semibold text-primaria">Do original à prova final</p>
+            <p class="text-xs text-suave max-w-xs mt-1.5 leading-relaxed">
+              Padronização editorial, revisão crítico-pedagógica, roteirização digital e alinhamento entre texto e projeto gráfico.
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-3 px-1">
+            <span data-editavel="legenda-imagem-destaque" class="text-xs text-suave">Materiais didáticos digitais, impressos e bilíngues</span>
+            <label class="somente-edicao cursor-pointer text-xs font-semibold text-primaria hover:underline items-center gap-1">
+              📤 Subir imagem
+              <input type="file" accept="image/*" class="hidden" onchange="carregarImagemLocal(event, 'imagem-destaque')" />
+            </label>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HABILIDADES FORTES & COMO CONTRIBUIR NOS PROJETOS -->
+  <section id="contribuicao" class="py-16 md:py-20 px-5 bg-secundario/65 border-b border-suave">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-2xl mb-10">
+        <span data-editavel="servicos-tag" class="text-xs font-bold uppercase tracking-widest text-destaque">Habilidades Fortes & Entregas</span>
+        <h2 data-editavel="servicos-titulo" class="font-serif text-3xl sm:text-4xl font-semibold text-primaria mt-2">Como minhas habilidades contribuem para o seu projeto</h2>
+        <p data-editavel="servicos-sub" class="text-sm text-suave mt-2 leading-relaxed">
+          Atuo tanto integrada a equipes editoriais quanto em projetos sob demanda, garantindo qualidade textual, coerência pedagógica e cumprimento de cronograma.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-card p-6 rounded-3xl border border-suave flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-primaria-suave text-primaria text-xs font-bold">Linguagens & Texto</span>
+            <h3 data-editavel="serv-1-titulo" class="font-serif text-lg font-semibold text-principal">Edição, Preparação & Revisão</h3>
+            <p data-editavel="serv-1-desc" class="text-xs text-suave leading-relaxed">
+              Domínio da norma-padrão, revisão crítico-pedagógica, preparação de originais, padronização editorial e cotejo minucioso de provas diagramadas.
+            </p>
+          </div>
+          <p data-editavel="serv-1-impacto" class="text-xs text-primaria font-medium pt-3 border-t border-suave">
+            <strong>Contribuição:</strong> Textos claros, coesos, adequados à faixa etária e livres de ruídos entre texto, atividade e gabarito.
+          </p>
+        </div>
+
+        <div class="bg-card p-6 rounded-3xl border border-suave flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-destaque-suave text-destaque text-xs font-bold">Bilíngue • Inglês C1</span>
+            <h3 data-editavel="serv-2-titulo" class="font-serif text-lg font-semibold text-principal">Autoria & Tradução Educacional</h3>
+            <p data-editavel="serv-2-desc" class="text-xs text-suave leading-relaxed">
+              Produção e adaptação de materiais didáticos bilíngues (EN/PT), garantindo naturalidade linguística e precisão terminológica em contextos escolares.
+            </p>
+          </div>
+          <p data-editavel="serv-2-impacto" class="text-xs text-primaria font-medium pt-3 border-t border-suave">
+            <strong>Contribuição:</strong> Materiais bilíngues consistentes sem traduções literais que comprometem a compreensão do estudante.
+          </p>
+        </div>
+
+        <div class="bg-card p-6 rounded
