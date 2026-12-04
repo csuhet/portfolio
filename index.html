@@ -256,4 +256,809 @@
           </p>
         </div>
 
-        <div class="bg-card p-6 rounded
+        <div class="bg-card p-6 rounded-3xl border border-suave flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-primaria-suave text-primaria text-xs font-bold">STEAM, Maker & EAD</span>
+            <h3 data-editavel="serv-3-titulo" class="font-serif text-lg font-semibold text-principal">Design Instrucional & Autoria</h3>
+            <p data-editavel="serv-3-desc" class="text-xs text-suave leading-relaxed">
+              Estruturação de sequências didáticas, jornadas maker, roteiros para Genially/LMS e planos de aula alinhados à BNCC e metodologias ativas.
+            </p>
+          </div>
+          <p data-editavel="serv-3-impacto" class="text-xs text-primaria font-medium pt-3 border-t border-suave">
+            <strong>Contribuição:</strong> Transformação de temas técnicos ou complexos em trilhas práticas, engajadoras e aplicáveis em sala.
+          </p>
+        </div>
+
+        <div class="bg-card p-6 rounded-3xl border border-suave flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-destaque-suave text-destaque text-xs font-bold">Fluxo & Qualidade</span>
+            <h3 data-editavel="serv-4-titulo" class="font-serif text-lg font-semibold text-principal">Supervisão & Controle Editorial</h3>
+            <p data-editavel="serv-4-desc" class="text-xs text-suave leading-relaxed">
+              Organização de cronogramas, interlocução com autores, revisores e diagramadores, além da validação final de projeto gráfico e licenciamento.
+            </p>
+          </div>
+          <p data-editavel="serv-4-impacto" class="text-xs text-primaria font-medium pt-3 border-t border-suave">
+            <strong>Contribuição:</strong> Ponte fluida entre pedagogia e design, reduzindo retrabalho nas etapas de fechamento de arquivo.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIERARQUIA DE MATERIAIS -->
+  <section id="portfolio" class="py-16 md:py-24 px-5 border-b border-suave">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span data-editavel="port-tag" class="text-xs font-bold uppercase tracking-widest text-destaque">Hierarquia de Produção</span>
+          <h2 data-editavel="port-titulo" class="font-serif text-3xl sm:text-4xl font-semibold text-primaria mt-2">Materiais Desenvolvidos</h2>
+          <p class="text-sm text-suave mt-1">Organizados por escopo de atuação — da supervisão e autoria recente aos materiais didáticos nacionais.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filtrarProjetos('todos')" data-filtro="todos" class="btn-filtro px-4 py-2 rounded-full text-xs font-semibold bg-primaria text-white transition">Todos</button>
+          <button onclick="filtrarProjetos('steam')" data-filtro="steam" class="btn-filtro px-4 py-2 rounded-full text-xs font-semibold bg-card border border-suave text-principal hover:border-primaria transition">STEAM, Maker & Bilíngue</button>
+          <button onclick="filtrarProjetos('edicao')" data-filtro="edicao" class="btn-filtro px-4 py-2 rounded-full text-xs font-semibold bg-card border border-suave text-principal hover:border-primaria transition">Edição, Revisão & BNCC</button>
+          <button onclick="filtrarProjetos('digital')" data-filtro="digital" class="btn-filtro px-4 py-2 rounded-full text-xs font-semibold bg-card border border-suave text-principal hover:border-primaria transition">Design Instrucional & Genially</button>
+        </div>
+      </div>
+
+      <div id="bloco-destaques" class="mb-14">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="px-3 py-1 rounded-full bg-destaque-suave text-destaque text-xs font-bold uppercase tracking-wider">Em Destaque • 2023–2027</span>
+          <div class="h-px flex-1" style="background-color: var(--borda-suave);"></div>
+        </div>
+        <div id="grid-destaques" class="grid md:grid-cols-3 gap-7"></div>
+      </div>
+
+      <div id="bloco-catalogo">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="px-3 py-1 rounded-full bg-primaria-suave text-primaria text-xs font-bold uppercase tracking-wider">Coleções Didáticas, PNLD & Interativos</span>
+          <div class="h-px flex-1" style="background-color: var(--borda-suave);"></div>
+        </div>
+        <div id="grid-catalogo" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESCRITA, PESQUISA & PROJETOS AUTORAIS -->
+  <section id="publicacoes" class="py-16 md:py-20 px-5 bg-secundario/50 border-b border-suave">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div class="max-w-2xl">
+          <span data-editavel="pub-tag" class="text-xs font-bold uppercase tracking-widest text-destaque">Acervo Complementar • Letras & Pesquisa</span>
+          <h2 data-editavel="pub-titulo" class="font-serif text-3xl font-semibold text-primaria mt-2">Escrita, Pesquisa & Projetos Autorais</h2>
+          <p data-editavel="pub-desc" class="text-sm text-suave mt-1.5 leading-relaxed">
+            Artigos pedagógicos, pesquisa acadêmica em Literatura Brasileira, criação poética e estudos de diagramação editorial que fundamentam meu olhar crítico sobre o texto.
+          </p>
+        </div>
+        <a href="https://www.clippings.me/users/carolinasuhet" target="_blank" class="text-xs font-semibold text-primaria hover:underline shrink-0">
+          Ver acervo histórico no Clippings.me ↗
+        </a>
+      </div>
+
+      <div id="grid-publicacoes" class="grid md:grid-cols-2 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- TRAJETÓRIA & FORMAÇÃO -->
+  <section id="trajetoria" class="py-16 md:py-20 px-5">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-10 items-start">
+      <div class="md:col-span-7 space-y-5">
+        <span data-editavel="sobre-tag" class="text-xs font-bold uppercase tracking-widest text-destaque">Trajetória Profissional</span>
+        <h2 data-editavel="sobre-titulo" class="font-serif text-3xl font-semibold text-primaria">Experiência integrada entre pedagogia, edição e qualidade gráfica.</h2>
+        <p data-editavel="sobre-p1" class="text-suave leading-relaxed text-sm sm:text-base">
+          Atuo hoje como <strong>Supervisora Editorial na Baya Creative Learning</strong>, coordenando o fluxo de produção de coleções STEAM e Aprendizagem Criativa, orientando equipe interna e autores externos, e assegurando o controle de qualidade pedagógico e gráfico.
+        </p>
+        <p data-editavel="sobre-p2" class="text-suave leading-relaxed text-sm sm:text-base">
+          Antes disso, atuei com produção de trilhas digitais na <strong>Galena</strong>, editoria de materiais de Linguagens e PNLD na <strong>Editora do Brasil</strong>, organização e revisão crítica de cadernos docentes no <strong>CENPEC (Olimíada de Língua Portuguesa)</strong> e docência bilíngue em sala de aula.
+        </p>
+
+        <div data-editavel="sobre-tags" class="pt-2 flex flex-wrap gap-2">
+          <span class="px-3.5 py-1.5 rounded-full bg-card border border-suave text-xs font-semibold text-principal">Revisão Crítica & Gramatical</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-card border border-suave text-xs font-semibold text-principal">Adobe InDesign & Acrobat</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-card border border-suave text-xs font-semibold text-principal">Genially & Moodle</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-card border border-suave text-xs font-semibold text-principal">Inglês Avançado (C1)</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-card border border-suave text-xs font-semibold text-principal">BNCC & PNLD</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-card border border-suave text-xs font-semibold text-principal">STEAM & Cultura Maker</span>
+        </div>
+      </div>
+
+      <div class="md:col-span-5 bg-card rounded-3xl p-7 border border-suave shadow-sm space-y-4">
+        <h3 data-editavel="formacao-titulo" class="font-serif text-xl font-semibold text-primaria">Formação Acadêmica & Cursos</h3>
+        <ul data-editavel="formacao-lista" class="space-y-3.5 text-sm">
+          <li class="border-b border-suave pb-3">
+            <p class="font-semibold text-principal">Pós-graduação em Língua Inglesa e suas Literaturas</p>
+            <p class="text-suave text-xs">Faculdade Unyleya • Conclusão em 2026</p>
+          </li>
+          <li class="border-b border-suave pb-3">
+            <p class="font-semibold text-principal">Pós-graduação em Desenho Instrucional</p>
+            <p class="text-suave text-xs">Universidade Federal de São Carlos (UFSCar)</p>
+          </li>
+          <li class="border-b border-suave pb-3">
+            <p class="font-semibold text-principal">Licenciatura em Letras — Português</p>
+            <p class="text-suave text-xs">Universidade Federal de São Paulo (Unifesp)</p>
+          </li>
+          <li>
+            <p class="font-semibold text-principal">Formação Complementar Editorial</p>
+            <p class="text-suave text-xs">Material Didático e Novas Tecnologias (UNESP, 2025) • Diagramação em InDesign (EBAC) • Produção Editorial (LABPUB) • Análise Sintática (UNESP)</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="py-16 md:py-20 px-5 bg-secundario/50 border-t border-suave">
+    <div class="max-w-5xl mx-auto bg-card rounded-3xl p-7 sm:p-11 border border-suave shadow-sm grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-6 space-y-4">
+        <span data-editavel="contato-tag" class="text-xs font-bold uppercase tracking-widest text-destaque">Contato</span>
+        <h2 data-editavel="contato-titulo" class="font-serif text-3xl font-semibold text-primaria">Vamos conversar sobre o seu projeto?</h2>
+        <p data-editavel="contato-desc" class="text-sm text-suave leading-relaxed">
+          Estou disponível para oportunidades de supervisão/edição editorial e projetos freelance de revisão, autoria, tradução e design instrucional.
+        </p>
+        <div data-editavel="contato-links" class="space-y-2 pt-2 text-sm">
+          <p>📧 <strong>E-mail:</strong> <a href="mailto:csuhet@gmail.com" class="text-primaria underline">csuhet@gmail.com</a></p>
+          <p>📱 <strong>WhatsApp:</strong> <a href="https://wa.me/5511957090855" target="_blank" class="text-primaria underline">(11) 95709-0855</a></p>
+          <p>💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/carolina-suhet-06948b1bb/" target="_blank" class="text-primaria underline">/in/carolina-suhet</a></p>
+        </div>
+      </div>
+
+      <div class="md:col-span-6 bg-principal p-6 rounded-2xl border border-suave space-y-4">
+        <p class="font-semibold text-sm text-primaria">Enviar mensagem rápida pelo WhatsApp:</p>
+        <div>
+          <label class="block text-xs font-semibold text-suave mb-1">Frente de atuação</label>
+          <select id="calc-servico" class="w-full rounded-xl border border-suave bg-card px-3.5 py-2.5 text-sm">
+            <option value="Edição e Revisão Crítico-Pedagógica">Edição e Revisão Crítico-Pedagógica</option>
+            <option value="Autoria de Material Didático / STEAM">Autoria de Material Didático / STEAM</option>
+            <option value="Tradução Educacional / Material Bilíngue">Tradução Educacional / Material Bilíngue</option>
+            <option value="Design Instrucional / Genially / EAD">Design Instrucional / Genially / EAD</option>
+            <option value="Oportunidade / Processo Seletivo Editorial">Oportunidade / Processo Seletivo Editorial</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-suave mb-1">Breve contexto ou prazo</label>
+          <input id="calc-detalhe" type="text" placeholder="Ex: Revisão de caderno do Ensino Fundamental..." class="w-full rounded-xl border border-suave bg-card px-3.5 py-2.5 text-sm" />
+        </div>
+        <button onclick="enviarWhatsApp()" class="w-full py-3 rounded-xl bg-destaque text-white font-semibold text-sm hover:opacity-95 transition">
+          Iniciar conversa no WhatsApp →
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ COM CITAÇÃO DA MAYA ANGELOU -->
+  <footer class="py-12 px-5 bg-principal border-t border-suave text-center">
+    <div class="max-w-2xl mx-auto space-y-4">
+      <blockquote class="space-y-1.5">
+        <p data-editavel="rodape-citacao" class="font-serif italic text-xl sm:text-2xl text-primaria tracking-wide">
+          “I believe words are things.”
+        </p>
+        <footer data-editavel="rodape-autor" class="text-xs font-bold uppercase tracking-[0.2em] text-destaque">
+          — Maya Angelou
+        </footer>
+      </blockquote>
+
+      <div class="w-12 h-px mx-auto my-4" style="background-color: var(--borda-suave);"></div>
+
+      <p data-editavel="rodape-texto" class="text-xs text-suave">
+        © 2026 Carolina Suhet Quintanilha — Edição, Revisão & Design Instrucional • São Paulo/SP
+      </p>
+    </div>
+  </footer>
+
+  <!-- MODAL DETALHES DO PROJETO -->
+  <div id="modal-projeto" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-card rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl relative border border-suave">
+      <button onclick="fecharModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-secundario hover:opacity-80 flex items-center justify-center text-principal font-bold">✕</button>
+      <div id="modal-conteudo"></div>
+    </div>
+  </div>
+
+  <!-- MODAL GERENCIADOR DE PROJETOS -->
+  <div id="modal-editor" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl space-y-6">
+      <div class="flex items-center justify-between border-b border-stone-200 pb-4">
+        <div>
+          <h3 class="font-serif text-2xl font-semibold text-stone-800">Gerenciar Materiais & Links</h3>
+          <p class="text-xs text-stone-500">Vincule os links públicos do Google Drive, suba imagens de capa ou adicione novos materiais.</p>
+        </div>
+        <button onclick="fecharGerenciadorProjetos()" class="w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 font-bold">✕</button>
+      </div>
+
+      <div class="bg-stone-50 p-4 rounded-2xl border border-stone-200 space-y-3">
+        <p class="text-xs font-bold uppercase tracking-wider text-stone-700">+ Adicionar Novo Material</p>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <input id="novo-titulo" type="text" placeholder="Título do material" class="rounded-lg border border-stone-300 px-3 py-2 text-sm bg-white">
+          <input id="novo-cliente" type="text" placeholder="Instituição / Editora e Ano" class="rounded-lg border border-stone-300 px-3 py-2 text-sm bg-white">
+          <select id="novo-nivel" class="rounded-lg border border-stone-300 px-3 py-2 text-sm bg-white">
+            <option value="destaque">Nível 1: Projeto em Destaque</option>
+            <option value="catalogo">Nível 2: Coleção Didática / Digital</option>
+            <option value="publicacao">Nível 3: Escrita, Pesquisa & Autoral</option>
+          </select>
+          <select id="novo-categoria" class="rounded-lg border border-stone-300 px-3 py-2 text-sm bg-white">
+            <option value="steam">Filtro: STEAM, Maker & Bilíngue</option>
+            <option value="edicao">Filtro: Edição, Revisão & BNCC</option>
+            <option value="digital">Filtro: Design Instrucional & Genially</option>
+          </select>
+          <input id="novo-link" type="url" placeholder="Link do PDF (Google Drive) ou Genially" class="sm:col-span-2 rounded-lg border border-stone-300 px-3 py-2 text-sm bg-white">
+          <input id="novo-material" type="text" placeholder="Sobre o material (1 frase objetiva)" class="rounded-lg border border-stone-300 px-3 py-2 text-sm bg-white">
+          <input id="novo-atuacao" type="text" placeholder="Minha atuação (1 frase objetiva)" class="rounded-lg border border-stone-300 px-3 py-2 text-sm bg-white">
+        </div>
+        <button onclick="adicionarProjeto()" class="px-4 py-2 rounded-lg bg-stone-800 text-white text-xs font-semibold hover:bg-stone-700">Adicionar Material</button>
+      </div>
+
+      <div id="lista-editor" class="space-y-4"></div>
+
+      <div class="flex justify-end gap-3 pt-4 border-t border-stone-200">
+        <button onclick="fecharGerenciadorProjetos()" class="px-4 py-2.5 rounded-xl border border-stone-300 text-xs font-semibold">Concluir</button>
+        <button onclick="baixarHTMLFinal()" class="px-5 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-500">
+          💾 Baixar Site Pronto (HTML)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PALETAS = {
+      salvia: {
+        '--bg-principal': '#FBF9F6',
+        '--bg-secundario': '#F2EDE7',
+        '--bg-card': '#FFFFFF',
+        '--cor-primaria': '#4E6E5D',
+        '--cor-primaria-suave': '#E6EFEA',
+        '--cor-destaque': '#C97A63',
+        '--cor-destaque-suave': '#F9EBE8',
+        '--texto-principal': '#2A302D',
+        '--texto-suave': '#5F6964',
+        '--borda-suave': '#E5DFD7'
+      },
+      lavanda: {
+        '--bg-principal': '#FAF8FC',
+        '--bg-secundario': '#F1EDF6',
+        '--bg-card': '#FFFFFF',
+        '--cor-primaria': '#6E638F',
+        '--cor-primaria-suave': '#EDE9F5',
+        '--cor-destaque': '#C98A7B',
+        '--cor-destaque-suave': '#F8ECE9',
+        '--texto-principal': '#2E2A3B',
+        '--texto-suave': '#68627A',
+        '--borda-suave': '#E5DFEE'
+      },
+      rosa: {
+        '--bg-principal': '#FCF9F9',
+        '--bg-secundario': '#F5EEEE',
+        '--bg-card': '#FFFFFF',
+        '--cor-primaria': '#8C5E68',
+        '--cor-primaria-suave': '#F6E8EC',
+        '--cor-destaque': '#6E8569',
+        '--cor-destaque-suave': '#E9F0E7',
+        '--texto-principal': '#382B2E',
+        '--texto-suave': '#706064',
+        '--borda-suave': '#EADFE1'
+      },
+      ceu: {
+        '--bg-principal': '#F7FAFC',
+        '--bg-secundario': '#EDF2F6',
+        '--bg-card': '#FFFFFF',
+        '--cor-primaria': '#53768D',
+        '--cor-primaria-suave': '#E6EFF5',
+        '--cor-destaque': '#D68972',
+        '--cor-destaque-suave': '#F9EBE6',
+        '--texto-principal': '#26323A',
+        '--texto-suave': '#5E6E78',
+        '--borda-suave': '#DCE4EB'
+      }
+    };
+
+    let paletaAtual = 'salvia';
+    let imagensSalvas = { 'foto-perfil': '', 'imagem-destaque': '' };
+
+    let PROJETOS = [
+      {
+        id: "baya-at-home-2027",
+        nivel: "destaque",
+        categoria: "steam",
+        tag: "Bilíngue & STEAM • 2027",
+        corFundo: "#F7E6D4",
+        imagemCapa: "",
+        titulo: "Coleção BAYA At Home — Year 3 & Year 4 (5ª Edição)",
+        cliente: "BAYA Creative Learning • Edição 2027",
+        sobreMaterial: "Revista bilíngue (EN/PT) de 46 páginas com desafios de aprendizagem criativa, sustentabilidade e engenharia para estudantes e famílias.",
+        minhaAtuacao: "Autoria, coordenação de produção, edição pedagógica, tradução (EN/PT), revisão e concepção de projeto gráfico.",
+        link: "",
+        tipoLink: "pdf"
+      },
+      {
+        id: "caderno-projetos-2027",
+        nivel: "destaque",
+        categoria: "steam",
+        tag: "Cultura Maker • 2027",
+        corFundo: "#F6EBC8",
+        imagemCapa: "",
+        titulo: "Caderno de Projetos — Ciclo 2 (2ª Edição)",
+        cliente: "BAYA Creative Learning • Edição 2027",
+        sobreMaterial: "Caderno de 130 páginas voltado ao registro de jornadas maker, com ferramentas de design thinking (Matriz de Priorização, Croqui e Kanban).",
+        minhaAtuacao: "Autoria integral, coordenação editorial da equipe e coautoria do projeto gráfico.",
+        link: "",
+        tipoLink: "pdf"
+      },
+      {
+        id: "manual-automathink-2026",
+        nivel: "destaque",
+        categoria: "steam",
+        tag: "Robótica & 3D • 2026",
+        corFundo: "#E6E0F5",
+        imagemCapa: "",
+        titulo: "Manual da Jornada: AutomaTHINK (9º Ano)",
+        cliente: "BAYA Creative Learning • 1ª Edição 2026",
+        sobreMaterial: "Guia digital sobre autômatos mecânicos e lógicos, programação em blocos com micro:bit, medição com paquímetro e modelagem 3D no Tinkercad.",
+        minhaAtuacao: "Autoria, coordenação de produção, adequação de linguagem técnica para o Ensino Fundamental II e projeto gráfico.",
+        link: "",
+        tipoLink: "pdf"
+      },
+      {
+        id: "cadernos-olp-cenpec",
+        nivel: "catalogo",
+        categoria: "edicao",
+        tag: "Língua Portuguesa & BNCC",
+        corFundo: "#E2ECE4",
+        imagemCapa: "",
+        titulo: "Cadernos Docentes: Pontos de Vista, Poetas da Escola & Memórias",
+        cliente: "CENPEC / Itaú Social • Olimpíada de Língua Portuguesa",
+        sobreMaterial: "Sequências didáticas oficiais (200+ págs. cada) organizadas em oficinas para o ensino de Artigo de Opinião, Poema e Memórias Literárias na rede pública.",
+        minhaAtuacao: "Organização editorial, revisão crítico-pedagógica, cotejo de provas diagramadas e homologação de Design Instrucional.",
+        link: "",
+        tipoLink: "pdf"
+      },
+      {
+        id: "genially-vendas-cs",
+        nivel: "catalogo",
+        categoria: "digital",
+        tag: "Design Instrucional & Genially",
+        corFundo: "#DCEEE8",
+        imagemCapa: "",
+        titulo: "Trilha Interativa: Vendas e Sucesso do Cliente",
+        cliente: "Galena • Educação Profissionalizante",
+        sobreMaterial: "Objeto de aprendizagem interativo desenvolvido para capacitar jovens nas etapas de pré-vendas, vendas e pós-vendas.",
+        minhaAtuacao: "Curadoria de conteúdo, roteirização instrucional, estruturação no Genially e alinhamento com objetivos de aprendizagem.",
+        link: "https://view.genial.ly/6310b59c938b1b0019d13e33",
+        tipoLink: "genially"
+      },
+      {
+        id: "editora-brasil-pnld",
+        nivel: "catalogo",
+        categoria: "edicao",
+        tag: "Linguagens & PNLD",
+        corFundo: "#EAE5DC",
+        imagemCapa: "",
+        titulo: "Materiais Digitais de Linguagens e Língua Portuguesa",
+        cliente: "Editora do Brasil • Mercado e PNLD",
+        sobreMaterial: "Coleções didáticas digitais de Língua Portuguesa e Linguagens voltadas à Educação Básica.",
+        minhaAtuacao: "Conferência de conteúdo didático e provas diagramadas, padronização editorial, aplicação de estilos e organização de referências para licenciamento.",
+        link: "",
+        tipoLink: "pdf"
+      },
+      {
+        id: "artigo-dia-mulher-olp",
+        nivel: "publicacao",
+        categoria: "edicao",
+        tag: "Publicação Pedagógica",
+        corFundo: "#F9EBE8",
+        imagemCapa: "",
+        titulo: "Dia Internacional da Mulher: possibilidades de trabalho na escola",
+        cliente: "Portal Olimpíada de Língua Portuguesa • Escrevendo o Futuro",
+        sobreMaterial: "Artigo propositivo com encaminhamentos didáticos para abordar igualdade de gênero e reflexão crítica em sala de aula.",
+        minhaAtuacao: "Autoria e curadoria de referências pedagógicas para docentes da rede pública.",
+        link: "https://www.clippings.me/users/carolinasuhet",
+        tipoLink: "pdf"
+      },
+      {
+        id: "ic-vida-capichaba",
+        nivel: "publicacao",
+        categoria: "edicao",
+        tag: "Pesquisa Acadêmica • Unifesp",
+        corFundo: "#EDE9F5",
+        imagemCapa: "",
+        titulo: "Modernidade e gênero: a escrita e a representação da mulher na revista Vida Capichaba (1929)",
+        cliente: "Escola de Filosofia, Letras e Ciências Humanas • Unifesp",
+        sobreMaterial: "Relatório de Iniciação Científica (72 págs.) analisando a imprensa modernista espírito-santense e a obra de Guilly Furtado Bandeira.",
+        minhaAtuacao: "Pesquisa documental em hemeroteca, análise literária e redação acadêmica.",
+        link: "",
+        tipoLink: "pdf"
+      },
+      {
+        id: "poemas-cartas-jesuiticas",
+        nivel: "publicacao",
+        categoria: "edicao",
+        tag: "Criação Literária • Unifesp / SP-Leituras",
+        corFundo: "#E6EFEA",
+        imagemCapa: "",
+        titulo: "Releituras poético-críticas das cartas jesuíticas",
+        cliente: "Cadernos Acadêmicos: Conexões Literárias (Nº 1)",
+        sobreMaterial: "Três poemas autorais ('A medicina da mata', 'Haverá muitos que dirão as mais novas da terra' e 'Costumes Bestiais e Costumes Maus').",
+        minhaAtuacao: "Criação poética em coautoria, revisitando criticamente relatos coloniais do século XVI.",
+        link: "",
+        tipoLink: "pdf"
+      },
+      {
+        id: "posteres-indesign-ebac",
+        nivel: "publicacao",
+        categoria: "digital",
+        tag: "Diagramação Editorial • InDesign",
+        corFundo: "#F2EDE7",
+        imagemCapa: "",
+        titulo: "Pôsteres de Divulgação Cultural e Institucional",
+        cliente: "Formação em Diagramação em InDesign • EBAC",
+        sobreMaterial: "Peças gráficas editoriais desenvolvidas com foco em hierarquia tipográfica, grid e composição visual.",
+        minhaAtuacao: "Diagramação e fechamento de arquivo em Adobe InDesign.",
+        link: "https://www.clippings.me/users/carolinasuhet",
+        tipoLink: "pdf"
+      }
+    ];
+
+    let filtroAtual = 'todos';
+
+    function alternarModoEdicao(ativar) {
+      const barra = document.getElementById('barra-edicao');
+      const editaveis = document.querySelectorAll('[data-editavel]');
+
+      if (ativar) {
+        document.body.classList.add('modo-edicao');
+        barra.classList.remove('hidden');
+        editaveis.forEach(el => el.setAttribute('contenteditable', 'true'));
+      } else {
+        document.body.classList.remove('modo-edicao');
+        barra.classList.add('hidden');
+        editaveis.forEach(el => el.removeAttribute('contenteditable'));
+        salvarEstadoLocal();
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'e') {
+        e.preventDefault();
+        const ativo = document.body.classList.contains('modo-edicao');
+        alternarModoEdicao(!ativo);
+      }
+    });
+
+    let cliquesLogo = 0;
+    let timerCliques = null;
+    document.getElementById('gatilho-edicao').addEventListener('click', () => {
+      cliquesLogo++;
+      clearTimeout(timerCliques);
+      if (cliquesLogo >= 3) {
+        cliquesLogo = 0;
+        const ativo = document.body.classList.contains('modo-edicao');
+        alternarModoEdicao(!ativo);
+      } else {
+        timerCliques = setTimeout(() => { cliquesLogo = 0; }, 700);
+      }
+    });
+
+    if (new URLSearchParams(window.location.search).get('editar') === '1') {
+      window.addEventListener('DOMContentLoaded', () => alternarModoEdicao(true));
+    }
+
+    function aplicarPaleta(nome) {
+      const cores = PALETAS[nome];
+      if (!cores) return;
+      paletaAtual = nome;
+      const root = document.documentElement;
+      Object.entries(cores).forEach(([variavel, valor]) => {
+        root.style.setProperty(variavel, valor);
+      });
+      salvarEstadoLocal();
+    }
+
+    function carregarImagemLocal(event, destino) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const dataUrl = e.target.result;
+        imagensSalvas[destino] = dataUrl;
+        aplicarImagemNoBox(destino, dataUrl);
+        salvarEstadoLocal();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function aplicarImagemNoBox(destino, src) {
+      if (!src) return;
+      if (destino === 'foto-perfil') {
+        const box = document.getElementById('box-foto-perfil');
+        box.className = 'w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden shadow-sm border border-suave';
+        box.innerHTML = `<img src="${src}" alt="Carolina Suhet" class="w-full h-full object-cover" />`;
+      } else if (destino === 'imagem-destaque') {
+        const box = document.getElementById('box-imagem-destaque');
+        box.className = 'w-full h-52 sm:h-56 rounded-2xl overflow-hidden border border-suave';
+        box.innerHTML = `<img src="${src}" alt="Amostra Editorial" class="w-full h-full object-cover" />`;
+      }
+    }
+
+    function carregarCapaProjeto(event, index) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        PROJETOS[index].imagemCapa = e.target.result;
+        salvarEstadoLocal();
+        renderizarProjetos();
+        abrirGerenciadorProjetos();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function criarCardPrincipal(p) {
+      return `
+        <article class="card-editorial bg-card rounded-3xl border border-suave overflow-hidden flex flex-col justify-between">
+          <div>
+            ${p.imagemCapa
+              ? `<div class="h-44 relative overflow-hidden">
+                   <img src="${p.imagemCapa}" alt="${p.titulo}" class="w-full h-full object-cover" />
+                   <span class="absolute top-3 left-3 text-[11px] font-bold uppercase tracking-wider bg-white/95 text-principal px-3 py-1 rounded-full shadow-sm">${p.tag}</span>
+                 </div>`
+              : `<div style="background-color: ${p.corFundo || '#E6EFEA'}" class="h-28 p-5 flex flex-col justify-between">
+                   <span class="self-start text-[11px] font-bold uppercase tracking-wider bg-white/85 text-principal px-3 py-1 rounded-full">${p.tag}</span>
+                   <p class="text-xs font-semibold text-principal/85 truncate">${p.cliente}</p>
+                 </div>`
+            }
+
+            <div class="p-6 space-y-3">
+              ${p.imagemCapa ? `<p class="text-[11px] font-semibold text-suave">${p.cliente}</p>` : ''}
+              <h3 class="font-serif text-xl font-semibold text-principal leading-snug">${p.titulo}</h3>
+              
+              <div class="space-y-2 pt-1 text-xs leading-relaxed">
+                <p class="text-suave"><strong class="text-principal">Sobre o material:</strong> ${p.sobreMaterial}</p>
+                <p class="text-suave"><strong class="text-primaria">Minha atuação:</strong> ${p.minhaAtuacao}</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 flex items-center justify-between gap-3 border-t border-suave">
+            <button onclick="abrirModal('${p.id}')" class="text-xs font-bold text-primaria hover:opacity-80 transition">
+              ${p.tipoLink === 'genially' ? 'Testar interativo →' : 'Ampliar detalhes →'}
+            </button>
+            ${p.link
+              ? `<a href="${p.link}" target="_blank" class="px-3.5 py-1.5 rounded-xl bg-primaria text-white text-xs font-semibold hover:opacity-95 transition">${p.tipoLink === 'genially' ? 'Abrir Genially ↗' : 'Abrir PDF ↗'}</a>`
+              : `<span class="text-[11px] text-suave">Acervo editorial</span>`
+            }
+          </div>
+        </article>
+      `;
+    }
+
+    function criarCardPublicacao(p) {
+      return `
+        <article class="card-editorial bg-card rounded-2xl p-6 border border-suave flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-primaria-suave text-primaria text-[11px] font-bold">${p.tag}</span>
+              <span class="text-[11px] text-suave font-medium">${p.cliente}</span>
+            </div>
+            <h3 class="font-serif text-lg font-semibold text-principal leading-snug">${p.titulo}</h3>
+            <p class="text-xs text-suave leading-relaxed"><strong class="text-principal">Sobre o material:</strong> ${p.sobreMaterial}</p>
+            <p class="text-xs text-suave leading-relaxed"><strong class="text-primaria">Minha atuação:</strong> ${p.minhaAtuacao}</p>
+          </div>
+
+          <div class="pt-3 border-t border-suave flex items-center justify-between">
+            <button onclick="abrirModal('${p.id}')" class="text-xs font-semibold text-primaria hover:underline">Ler resumo completo →</button>
+            ${p.link
+              ? `<a href="${p.link}" target="_blank" class="text-xs font-bold text-destaque hover:underline">Acessar material ↗</a>`
+              : `<span class="text-[11px] text-suave">PDF disponível sob consulta</span>`
+            }
+          </div>
+        </article>
+      `;
+    }
+
+    function renderizarProjetos() {
+      const filtrados = filtroAtual === 'todos' ? PROJETOS : PROJETOS.filter(p => p.categoria === filtroAtual);
+
+      const destaques = filtrados.filter(p => p.nivel === 'destaque');
+      const catalogo = filtrados.filter(p => p.nivel === 'catalogo');
+      const publicacoes = PROJETOS.filter(p => p.nivel === 'publicacao');
+
+      document.getElementById('bloco-destaques').style.display = destaques.length ? 'block' : 'none';
+      document.getElementById('bloco-catalogo').style.display = catalogo.length ? 'block' : 'none';
+
+      document.getElementById('grid-destaques').innerHTML = destaques.map(criarCardPrincipal).join('');
+      document.getElementById('grid-catalogo').innerHTML = catalogo.map(criarCardPrincipal).join('');
+      document.getElementById('grid-publicacoes').innerHTML = publicacoes.map(criarCardPublicacao).join('');
+    }
+
+    function filtrarProjetos(cat) {
+      filtroAtual = cat;
+      document.querySelectorAll('.btn-filtro').forEach(btn => {
+        const ativo = btn.dataset.filtro === cat;
+        btn.className = ativo
+          ? 'btn-filtro px-4 py-2 rounded-full text-xs font-semibold bg-primaria text-white transition'
+          : 'btn-filtro px-4 py-2 rounded-full text-xs font-semibold bg-card border border-suave text-principal hover:border-primaria transition';
+      });
+      renderizarProjetos();
+    }
+
+    function abrirModal(id) {
+      const p = PROJETOS.find(item => item.id === id);
+      if (!p) return;
+      const modal = document.getElementById('modal-projeto');
+      const conteudo = document.getElementById('modal-conteudo');
+
+      const embedGenially = p.tipoLink === 'genially' && p.link
+        ? `<div class="mt-5 rounded-2xl overflow-hidden border border-suave aspect-video bg-secundario">
+             <iframe src="${p.link}" class="w-full h-full" frameborder="0" allowfullscreen="true"></iframe>
+           </div>`
+        : '';
+
+      conteudo.innerHTML = `
+        <span class="text-xs font-bold uppercase tracking-wider text-destaque">${p.tag} • ${p.cliente}</span>
+        <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-primaria mt-1">${p.titulo}</h3>
+        <div class="mt-4 space-y-3 bg-secundario/70 p-4 rounded-2xl text-sm">
+          <p class="text-principal"><strong>Sobre o material:</strong> ${p.sobreMaterial}</p>
+          <p class="text-principal"><strong>Minha atuação:</strong> ${p.minhaAtuacao}</p>
+        </div>
+        ${embedGenially}
+        <div class="mt-6 flex flex-wrap gap-3">
+          ${p.link
+            ? `<a href="${p.link}" target="_blank" class="px-5 py-2.5 rounded-xl bg-primaria text-white text-sm font-semibold hover:opacity-95">Abrir arquivo / link ↗</a>`
+            : `<a href="#contato" onclick="fecharModal()" class="px-5 py-2.5 rounded-xl bg-primaria text-white text-sm font-semibold hover:opacity-95">Solicitar amostra deste material</a>`
+          }
+          <button onclick="fecharModal()" class="px-5 py-2.5 rounded-xl border border-suave text-principal text-sm font-semibold hover:border-primaria">Fechar</button>
+        </div>
+      `;
+      modal.classList.remove('hidden');
+    }
+
+    function fecharModal() {
+      document.getElementById('modal-projeto').classList.add('hidden');
+    }
+
+    function abrirGerenciadorProjetos() {
+      const lista = document.getElementById('lista-editor');
+      lista.innerHTML = PROJETOS.map((p, i) => `
+        <div class="p-4 rounded-2xl border border-stone-200 bg-stone-50/70 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-bold text-stone-700">#${i + 1} • ${p.nivel.toUpperCase()}</span>
+            <div class="flex items-center gap-3">
+              <label class="cursor-pointer text-xs font-semibold text-emerald-700 hover:underline">
+                🖼️ ${p.imagemCapa ? 'Trocar capa' : 'Subir imagem de capa'}
+                <input type="file" accept="image/*" class="hidden" onchange="carregarCapaProjeto(event, ${i})" />
+              </label>
+              <button onclick="removerProjeto(${i})" class="text-xs text-rose-600 hover:underline">Excluir</button>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-2.5">
+            <input type="text" value="${p.titulo.replace(/"/g, '"')}" onchange="editarCampoProjeto(${i}, 'titulo', this.value)" placeholder="Título" class="rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white font-semibold">
+            <input type="text" value="${p.cliente.replace(/"/g, '"')}" onchange="editarCampoProjeto(${i}, 'cliente', this.value)" placeholder="Cliente e Ano" class="rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white">
+            <input type="url" value="${p.link}" onchange="editarCampoProjeto(${i}, 'link', this.value)" placeholder="Link do PDF (Google Drive) ou Genially" class="sm:col-span-2 rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white">
+            <textarea rows="2" onchange="editarCampoProjeto(${i}, 'sobreMaterial', this.value)" placeholder="Sobre o material" class="rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white">${p.sobreMaterial}</textarea>
+            <textarea rows="2" onchange="editarCampoProjeto(${i}, 'minhaAtuacao', this.value)" placeholder="Minha atuação" class="rounded-lg border border-stone-300 px-3 py-1.5 text-xs bg-white">${p.minhaAtuacao}</textarea>
+          </div>
+        </div>
+      `).join('');
+      document.getElementById('modal-editor').classList.remove('hidden');
+    }
+
+    function fecharGerenciadorProjetos() {
+      document.getElementById('modal-editor').classList.add('hidden');
+    }
+
+    function editarCampoProjeto(index, campo, valor) {
+      PROJETOS[index][campo] = valor.trim();
+      if (campo === 'link') {
+        PROJETOS[index].tipoLink = valor.includes('genial.ly') ? 'genially' : 'pdf';
+      }
+      salvarEstadoLocal();
+      renderizarProjetos();
+    }
+
+    function adicionarProjeto() {
+      const titulo = document.getElementById('novo-titulo').value.trim();
+      const cliente = document.getElementById('novo-cliente').value.trim();
+      const nivel = document.getElementById('novo-nivel').value;
+      const categoria = document.getElementById('novo-categoria').value;
+      const link = document.getElementById('novo-link').value.trim();
+      const sobreMaterial = document.getElementById('novo-material').value.trim();
+      const minhaAtuacao = document.getElementById('novo-atuacao').value.trim();
+
+      if (!titulo) return alert('Digite pelo menos o título do material.');
+
+      PROJETOS.unshift({
+        id: 'proj-' + Date.now(),
+        nivel,
+        categoria,
+        tag: 'Novo Material',
+        corFundo: '#E6EFEA',
+        imagemCapa: '',
+        titulo,
+        cliente: cliente || 'Projeto Editorial',
+        sobreMaterial: sobreMaterial || 'Material educacional desenvolvido sob medida.',
+        minhaAtuacao: minhaAtuacao || 'Edição, revisão pedagógica e acompanhamento editorial.',
+        link,
+        tipoLink: link.includes('genial.ly') ? 'genially' : 'pdf'
+      });
+
+      salvarEstadoLocal();
+      renderizarProjetos();
+      abrirGerenciadorProjetos();
+    }
+
+    function removerProjeto(index) {
+      if (confirm('Deseja excluir este item?')) {
+        PROJETOS.splice(index, 1);
+        salvarEstadoLocal();
+        renderizarProjetos();
+        abrirGerenciadorProjetos();
+      }
+    }
+
+    function salvarEstadoLocal() {
+      const textos = {};
+      document.querySelectorAll('[data-editavel]').forEach(el => {
+        textos[el.dataset.editavel] = el.innerHTML;
+      });
+      localStorage.setItem('carolina_portfolio_v7', JSON.stringify({
+        paletaAtual,
+        imagensSalvas,
+        textos,
+        PROJETOS
+      }));
+    }
+
+    function carregarEstadoLocal() {
+      const salvo = JSON.parse(localStorage.getItem('carolina_portfolio_v7'));
+      if (!salvo) return;
+      if (salvo.paletaAtual) aplicarPaleta(salvo.paletaAtual);
+      if (salvo.imagensSalvas) {
+        imagensSalvas = salvo.imagensSalvas;
+        aplicarImagemNoBox('foto-perfil', imagensSalvas['foto-perfil']);
+        aplicarImagemNoBox('imagem-destaque', imagensSalvas['imagem-destaque']);
+      }
+      if (salvo.textos) {
+        Object.entries(salvo.textos).forEach(([chave, html]) => {
+          const el = document.querySelector(`[data-editavel="${chave}"]`);
+          if (el) el.innerHTML = html;
+        });
+      }
+      if (salvo.PROJETOS) PROJETOS = salvo.PROJETOS;
+    }
+
+    document.addEventListener('input', (e) => {
+      if (e.target.hasAttribute('data-editavel')) {
+        salvarEstadoLocal();
+      }
+    });
+
+    function baixarHTMLFinal() {
+      alternarModoEdicao(false);
+      fecharGerenciadorProjetos();
+
+      const clone = document.documentElement.cloneNode(true);
+      const scriptTag = clone.querySelector('script:last-of-type');
+      scriptTag.textContent = scriptTag.textContent
+        .replace(/let paletaAtual = '.*?';/, `let paletaAtual = '${paletaAtual}';`)
+        .replace(/let imagensSalvas = \{[\s\S]*?\};/, `let imagensSalvas = ${JSON.stringify(imagensSalvas)};`)
+        .replace(/let PROJETOS = \[[\s\S]*?\];/, `let PROJETOS = ${JSON.stringify(PROJETOS, null, 2)};`);
+
+      const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'index.html';
+      a.click();
+    }
+
+    function enviarWhatsApp() {
+      const servico = document.getElementById('calc-servico').value;
+      const detalhe = document.getElementById('calc-detalhe').value;
+      const texto = `Olá, Carolina! Vi seu portfólio e gostaria de conversar sobre *${servico}*. ${detalhe ? 'Contexto: ' + detalhe : ''}`;
+      window.open(`https://wa.me/5511957090855?text=${encodeURIComponent(texto)}`, '_blank');
+    }
+
+    carregarEstadoLocal();
+    renderizarProjetos();
+  </script>
+</body>
+</html>
